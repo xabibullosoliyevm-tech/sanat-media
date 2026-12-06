@@ -1,0 +1,55 @@
+{
+ "cards": [
+  [
+   0,
+   3.2,
+   "gold",
+   [
+    "MYTH OR FACT?"
+   ],
+   [
+    "Afsonami yoki haqiqat?"
+   ]
+  ],
+  [
+   3.2,
+   8,
+   "white",
+   [
+    "Ulugh Beg mapped the stars",
+    "with a telescope"
+   ],
+   [
+    "Ulug'bek yulduzlarni teleskop",
+    "bilan o'rgangan"
+   ]
+  ],
+  [
+   8,
+   13.5,
+   "red",
+   [
+    "MYTH.",
+    "The telescope appeared in 1608"
+   ],
+   [
+    "Teleskop undan ~160 yil keyin",
+    "paydo bo'lgan"
+   ]
+  ],
+  [
+   13.5,
+   20,
+   "green",
+   [
+    "He used the naked eye",
+    "and a ~40 m sextant"
+   ],
+   [
+    "U oddiy ko'z va 40 metrlik",
+    "asbob bilan o'lchagan"
+   ]
+  ]
+ ],
+ "duration": 20
+}

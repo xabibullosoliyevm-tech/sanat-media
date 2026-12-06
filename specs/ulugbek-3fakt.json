@@ -1,0 +1,67 @@
+{
+ "duration": 20,
+ "cards": [
+  [
+   0,
+   3.2,
+   "gold",
+   [
+    "3 FACTS ABOUT ULUGH BEG",
+    "THAT SOUND FAKE"
+   ],
+   [
+    "Ulug'bek haqida ishonish qiyin 3 fakt"
+   ]
+  ],
+  [
+   3.2,
+   8,
+   "white",
+   [
+    "1. His year was off by",
+    "only 25 seconds"
+   ],
+   [
+    "Kopernikdan ham aniqroq: yil uzunligida",
+    "atigi 25 soniya xato"
+   ]
+  ],
+  [
+   8,
+   12.8,
+   "white",
+   [
+    "2. His sextant had a",
+    "radius of ~40 metres"
+   ],
+   [
+    "Butun rasadxona shu asbob",
+    "atrofida qurilgan"
+   ]
+  ],
+  [
+   12.8,
+   17.6,
+   "white",
+   [
+    "3. A crater on the Moon",
+    "is named after him"
+   ],
+   [
+    "Oyda uning nomidagi krater bor"
+   ]
+  ],
+  [
+   17.6,
+   20,
+   "gold",
+   [
+    "Next: Biruni",
+    "Follow the series"
+   ],
+   [
+    "Keyingisi: Abu Rayhon Beruniy"
+   ]
+  ]
+ ]
+}

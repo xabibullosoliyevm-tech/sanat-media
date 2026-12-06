@@ -1,0 +1,30 @@
+{
+ "cards": [
+  [
+   0,
+   3.5,
+   "gold",
+   [
+    "WHO SHOULD AI",
+    "PAINT NEXT?"
+   ],
+   [
+    "AI keyingi kimni chizsin?"
+   ]
+  ],
+  [
+   3.5,
+   12,
+   "white",
+   [
+    "1 - al-Farghani",
+    "2 - Imam al-Bukhari",
+    "3 - Jalal al-Din Mangburni"
+   ],
+   [
+    "Raqamni izohda yozing"
+   ]
+  ]
+ ],
+ "duration": 12
+}
