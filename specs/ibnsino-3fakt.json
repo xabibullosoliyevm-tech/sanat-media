@@ -1,0 +1,71 @@
+{
+ "duration": 20,
+ "cards": [
+  [
+   0,
+   3.2,
+   "gold",
+   [
+    "3 FACTS ABOUT IBN SINA",
+    "THAT SOUND FAKE"
+   ],
+   [
+    "Ibn Sino haqida ishonish qiyin 3 fakt"
+   ],
+   9
+  ],
+  [
+   3.2,
+   7.6,
+   "white",
+   [
+    "1. By age 10 he knew the",
+    "whole Quran by heart"
+   ],
+   [
+    "10 yoshida Qur'onni to'liq yod olgan"
+   ],
+   1
+  ],
+  [
+   7.6,
+   12.2,
+   "white",
+   [
+    "2. Europe printed his book",
+    "~60 times (1500-1674)"
+   ],
+   [
+    "«Tib qonunlari» Yevropada ~60 marta",
+    "to'liq yoki qisman nashr etilgan"
+   ],
+   8
+  ],
+  [
+   12.2,
+   16.8,
+   "white",
+   [
+    "3. Thrown into prison,",
+    "he kept writing books"
+   ],
+   [
+    "Qamoqda ham kitob yozishda davom etgan"
+   ],
+   7
+  ],
+  [
+   16.8,
+   20,
+   "gold",
+   [
+    "Next: did he burn",
+    "the royal library?"
+   ],
+   [
+    "Keyingisi: kutubxonani u yoqqanmi?"
+   ],
+   6
+  ]
+ ]
+}

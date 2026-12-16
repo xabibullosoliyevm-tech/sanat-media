@@ -1,0 +1,74 @@
+{
+ "duration": 20,
+ "cards": [
+  [
+   0,
+   3.4,
+   "gold",
+   [
+    "ОН СЖЁГ БИБЛИОТЕКУ",
+    "ПРАВИТЕЛЯ?"
+   ],
+   [
+    "Saroy kutubxonasini Ibn Sino yoqqanmi?"
+   ],
+   6,
+   1
+  ],
+  [
+   3.4,
+   8,
+   "white",
+   [
+    "Он вылечил эмира и попал",
+    "в его библиотеку"
+   ],
+   [
+    "Amirni davolab, saroy kutubxonasiga",
+    "kirish huquqini oldi"
+   ],
+   4
+  ],
+  [
+   8,
+   12.6,
+   "red",
+   [
+    "Потом она сгорела.",
+    "Враги обвинили его."
+   ],
+   [
+    "Keyin kutubxona yonib ketdi.",
+    "Dushmanlari uni aybladi"
+   ],
+   6,
+   1
+  ],
+  [
+   12.6,
+   17,
+   "green",
+   [
+    "Доказательств нет.",
+    "Это лишь обвинение."
+   ],
+   [
+    "Dalil yo'q — bu faqat ayblov"
+   ],
+   7
+  ],
+  [
+   17,
+   20,
+   "gold",
+   [
+    "Что выбрали бы вы:",
+    "золото или книги?"
+   ],
+   [
+    "Siz nimani so'rardingiz? Izohda yozing"
+   ],
+   5
+  ]
+ ]
+}
