@@ -1,0 +1,10 @@
+{
+ "duration": 20,
+ "cards": [
+  [0, 3.2, "gold", ["3 ФАКТА ОБ ИБН СИНЕ,", "ПОХОЖИЕ НА ВЫМЫСЕЛ"], ["Ibn Sino haqida ishonish qiyin 3 fakt"], 9],
+  [3.2, 7.6, "white", ["1. К 10 годам он знал", "весь Коран наизусть"], ["10 yoshida Qur'onni to'liq yod olgan"], 1],
+  [7.6, 12.2, "white", ["2. В Европе его «Канон»", "издали ~60 раз"], ["«Tib qonunlari» 1500-1674-yillarda", "~60 marta to'liq yoki qisman chiqqan"], 8],
+  [12.2, 16.8, "white", ["3. Его бросили в тюрьму,", "но он продолжал писать"], ["Qamoqda ham kitob yozishda davom etgan"], 7],
+  [16.8, 20, "gold", ["Какой факт удивил вас?", "1, 2 или 3 — пишите"], ["Ibn Sino 3/5. Obuna bo'ling!"], 6]
+ ]
+}
