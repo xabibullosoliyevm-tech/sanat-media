@@ -1,6 +1,6 @@
 # qandayyasaladi.uz — "Qanday yasaladi?" seriyasi
 
-Instagram: https://www.instagram.com/qandayyasaladi.uz/ (Chrome orqali Instagram saytidan joylanadi; Buffer'da joy yo'q)
+Instagram: https://www.instagram.com/qandayyasaladi.uz/ — Buffer kanali 6b340deaff36e1dda230741d (30-dek 2026 dan; YouTube Buffer'dan uzildi, YouTube'ga Studio orqali joylanadi)
 
 ## Engine (engine/)
 - ball.py — cairo 3D (football misoli: kesik ikosaedr, painter sort, Lambert yorug'lik)
