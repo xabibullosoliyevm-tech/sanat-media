@@ -21,3 +21,6 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
    - FB sahifa 6b13c8698541f09ecb52e43f: facebook.type reel, shareNow
 3. YouTube: Buffer bepul rejada YouTube'ga avtomatik joylamaydi → Chrome'da youtube.com/upload (AI Paints Its Ancestors kanali), hidden file-input ga file_upload, sarlavha/tavsif JS execCommand('insertText') bilan, "Нет, это видео не для детей", Далее×3, PUBLIC, Сохранить.
 4. xabibullo.soliyev.m storiysi: Instagram saytida "История" yo'q — kompyuterdan qilib bo'lmaydi; foydalanuvchiga telefondan ulashishni eslat.
+
+## Statistika saboqlari
+- 01-futbol (54 s): 1 soatda 1324 ko'rish, 940 odam, 22 layk, lekin o'rtacha ko'rish 0:08 → keyingilari 35–40 s, birinchi 2 s da kuchli harakat, kadr har 2–3 s.
