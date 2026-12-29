@@ -13,3 +13,11 @@ Instagram: https://www.instagram.com/qandayyasaladi.uz/ (Chrome orqali Instagram
 
 ## Formula (tonyshev.motion uslubi)
 Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirida -> "Keyingisi nima? Izohda yozing"
+
+## Repost (har bir yangi rolik)
+1. Video GitHub'ga push → raw URL: https://raw.githubusercontent.com/xabibullosoliyevm-tech/sanat-media/media/qanday/NN-mavzu/<fayl>.mp4
+2. Buffer (org 6b13be4959200caf1c0169fc): upload_asset(url) →
+   - IG ai.paints.ancestors 6b13c0798541f09ecb5260ed: reel, shouldShareToFeed true, isAiGenerated true, shareNow, matnda "@qandayyasaladi.uz ga obuna bo'ling"
+   - FB sahifa 6b13c8698541f09ecb52e43f: facebook.type reel, shareNow
+3. YouTube: Buffer bepul rejada YouTube'ga avtomatik joylamaydi → Chrome'da youtube.com/upload (AI Paints Its Ancestors kanali), hidden file-input ga file_upload, sarlavha/tavsif JS execCommand('insertText') bilan, "Нет, это видео не для детей", Далее×3, PUBLIC, Сохранить.
+4. xabibullo.soliyev.m storiysi: Instagram saytida "История" yo'q — kompyuterdan qilib bo'lmaydi; foydalanuvchiga telefondan ulashishni eslat.
