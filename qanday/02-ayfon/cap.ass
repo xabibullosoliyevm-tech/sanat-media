@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Poppins,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,290,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:00.57,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}DUNYODAGI{\c&HFFFFFF&\fscx100\fscy100} ENG KATTA
+Dialogue: 0,0:00:00.57,0:00:00.81,K,,0,0,0,,DUNYODAGI {\c&H00D7FF&\fscx108\fscy108}ENG{\c&HFFFFFF&\fscx100\fscy100} KATTA
+Dialogue: 0,0:00:00.81,0:00:01.14,K,,0,0,0,,DUNYODAGI ENG {\c&H00D7FF&\fscx108\fscy108}KATTA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.14,0:00:01.47,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}AYFON{\c&HFFFFFF&\fscx100\fscy100} ZAVODI KUNIGA
+Dialogue: 0,0:00:01.47,0:00:01.85,K,,0,0,0,,AYFON {\c&H00D7FF&\fscx108\fscy108}ZAVODI{\c&HFFFFFF&\fscx100\fscy100} KUNIGA
+Dialogue: 0,0:00:01.85,0:00:02.23,K,,0,0,0,,AYFON ZAVODI {\c&H00D7FF&\fscx108\fscy108}KUNIGA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.23,0:00:02.56,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}YARIM{\c&HFFFFFF&\fscx100\fscy100} MILLION TELEFON
+Dialogue: 0,0:00:02.56,0:00:02.99,K,,0,0,0,,YARIM {\c&H00D7FF&\fscx108\fscy108}MILLION{\c&HFFFFFF&\fscx100\fscy100} TELEFON
+Dialogue: 0,0:00:02.99,0:00:03.41,K,,0,0,0,,YARIM MILLION {\c&H00D7FF&\fscx108\fscy108}TELEFON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.41,0:00:03.84,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}CHIQARA{\c&HFFFFFF&\fscx100\fscy100} OLADI!
+Dialogue: 0,0:00:03.84,0:00:04.22,K,,0,0,0,,CHIQARA {\c&H00D7FF&\fscx108\fscy108}OLADI!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.92,0:00:05.17,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QAYSI{\c&HFFFFFF&\fscx100\fscy100} SHAHARDA?
+Dialogue: 0,0:00:05.17,0:00:05.56,K,,0,0,0,,QAYSI {\c&H00D7FF&\fscx108\fscy108}SHAHARDA?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.90,0:00:06.44,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}OXIRIGACHA{\c&HFFFFFF&\fscx100\fscy100} KO'RING!
+Dialogue: 0,0:00:06.44,0:00:06.89,K,,0,0,0,,OXIRIGACHA {\c&H00D7FF&\fscx108\fscy108}KO'RING!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.52,0:00:07.97,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}HAMMASI{\c&HFFFFFF&\fscx100\fscy100} ODDIY
+Dialogue: 0,0:00:07.97,0:00:08.32,K,,0,0,0,,HAMMASI {\c&H00D7FF&\fscx108\fscy108}ODDIY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.32,0:00:08.86,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ALYUMINIY{\c&HFFFFFF&\fscx100\fscy100} BO'LAGIDAN
+Dialogue: 0,0:00:08.86,0:00:09.46,K,,0,0,0,,ALYUMINIY {\c&H00D7FF&\fscx108\fscy108}BO'LAGIDAN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.46,0:00:10.11,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}BOSHLANADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.54,0:00:10.93,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}STANOK{\c&HFFFFFF&\fscx100\fscy100} UNI
+Dialogue: 0,0:00:10.93,0:00:11.18,K,,0,0,0,,STANOK {\c&H00D7FF&\fscx108\fscy108}UNI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.18,0:00:11.92,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}MILLIMETRNING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.92,0:00:12.56,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ULUSHIGACHA{\c&HFFFFFF&\fscx100\fscy100} ANIQLIKDA
+Dialogue: 0,0:00:12.56,0:00:13.11,K,,0,0,0,,ULUSHIGACHA {\c&H00D7FF&\fscx108\fscy108}ANIQLIKDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.11,0:00:13.50,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}O'YIB,{\c&HFFFFFF&\fscx100\fscy100} TELEFON
+Dialogue: 0,0:00:13.50,0:00:13.95,K,,0,0,0,,O'YIB, {\c&H00D7FF&\fscx108\fscy108}TELEFON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.95,0:00:14.49,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KORPUSIGA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.49,0:00:15.18,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}AYLANTIRADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.42,0:00:15.75,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KEYIN{\c&HFFFFFF&\fscx100\fscy100} KORPUS QUM
+Dialogue: 0,0:00:15.75,0:00:16.14,K,,0,0,0,,KEYIN {\c&H00D7FF&\fscx108\fscy108}KORPUS{\c&HFFFFFF&\fscx100\fscy100} QUM
+Dialogue: 0,0:00:16.14,0:00:16.37,K,,0,0,0,,KEYIN KORPUS {\c&H00D7FF&\fscx108\fscy108}QUM{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.37,0:00:16.71,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}BILAN{\c&HFFFFFF&\fscx100\fscy100} ISHLANADI VA
+Dialogue: 0,0:00:16.71,0:00:17.23,K,,0,0,0,,BILAN {\c&H00D7FF&\fscx108\fscy108}ISHLANADI{\c&HFFFFFF&\fscx100\fscy100} VA
+Dialogue: 0,0:00:17.23,0:00:17.43,K,,0,0,0,,BILAN ISHLANADI {\c&H00D7FF&\fscx108\fscy108}VA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.43,0:00:17.81,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}RANGGA{\c&HFFFFFF&\fscx100\fscy100} BO'YALADI.
+Dialogue: 0,0:00:17.81,0:00:18.38,K,,0,0,0,,RANGGA {\c&H00D7FF&\fscx108\fscy108}BO'YALADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.85,0:00:19.57,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}TELEFONNING{\c&HFFFFFF&\fscx100\fscy100} MIYASI,
+Dialogue: 0,0:00:19.57,0:00:20.07,K,,0,0,0,,TELEFONNING {\c&H00D7FF&\fscx108\fscy108}MIYASI,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.07,0:00:20.79,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}PROTSESSOR,{\c&HFFFFFF&\fscx100\fscy100} TAYVANDA
+Dialogue: 0,0:00:20.79,0:00:21.35,K,,0,0,0,,PROTSESSOR, {\c&H00D7FF&\fscx108\fscy108}TAYVANDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.35,0:00:21.96,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}YASALADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.12,0:00:22.57,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}UNDAGI{\c&HFFFFFF&\fscx100\fscy100} CHIZIQLAR ODAM
+Dialogue: 0,0:00:22.57,0:00:23.19,K,,0,0,0,,UNDAGI {\c&H00D7FF&\fscx108\fscy108}CHIZIQLAR{\c&HFFFFFF&\fscx100\fscy100} ODAM
+Dialogue: 0,0:00:23.19,0:00:23.53,K,,0,0,0,,UNDAGI CHIZIQLAR {\c&H00D7FF&\fscx108\fscy108}ODAM{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.53,0:00:24.10,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SOCHIDAN{\c&HFFFFFF&\fscx100\fscy100} MINGLAB MARTA
+Dialogue: 0,0:00:24.10,0:00:24.60,K,,0,0,0,,SOCHIDAN {\c&H00D7FF&\fscx108\fscy108}MINGLAB{\c&HFFFFFF&\fscx100\fscy100} MARTA
+Dialogue: 0,0:00:24.60,0:00:25.00,K,,0,0,0,,SOCHIDAN MINGLAB {\c&H00D7FF&\fscx108\fscy108}MARTA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.00,0:00:25.62,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}INGICHKA!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.99,0:00:26.40,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}EKRAN,{\c&HFFFFFF&\fscx100\fscy100} BATAREYA VA
+Dialogue: 0,0:00:26.40,0:00:26.92,K,,0,0,0,,EKRAN, {\c&H00D7FF&\fscx108\fscy108}BATAREYA{\c&HFFFFFF&\fscx100\fscy100} VA
+Dialogue: 0,0:00:26.92,0:00:27.12,K,,0,0,0,,EKRAN, BATAREYA {\c&H00D7FF&\fscx108\fscy108}VA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.12,0:00:27.69,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KAMERALAR{\c&HFFFFFF&\fscx100\fscy100} BOSHQA
+Dialogue: 0,0:00:27.69,0:00:28.11,K,,0,0,0,,KAMERALAR {\c&H00D7FF&\fscx108\fscy108}BOSHQA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.11,0:00:28.78,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ZAVODLARDAN{\c&HFFFFFF&\fscx100\fscy100} KELADI.
+Dialogue: 0,0:00:28.78,0:00:29.24,K,,0,0,0,,ZAVODLARDAN {\c&H00D7FF&\fscx108\fscy108}KELADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.76,0:00:30.15,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}YIG'UV{\c&HFFFFFF&\fscx100\fscy100} LINIYASIDA
+Dialogue: 0,0:00:30.15,0:00:30.74,K,,0,0,0,,YIG'UV {\c&H00D7FF&\fscx108\fscy108}LINIYASIDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.74,0:00:31.28,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ISHCHILAR{\c&HFFFFFF&\fscx100\fscy100} VA ROBOTLAR
+Dialogue: 0,0:00:31.28,0:00:31.47,K,,0,0,0,,ISHCHILAR {\c&H00D7FF&\fscx108\fscy108}VA{\c&HFFFFFF&\fscx100\fscy100} ROBOTLAR
+Dialogue: 0,0:00:31.47,0:00:31.96,K,,0,0,0,,ISHCHILAR VA {\c&H00D7FF&\fscx108\fscy108}ROBOTLAR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.96,0:00:32.35,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ULARNI{\c&HFFFFFF&\fscx100\fscy100} BIRLASHTIRADI:
+Dialogue: 0,0:00:32.35,0:00:33.14,K,,0,0,0,,ULARNI {\c&H00D7FF&\fscx108\fscy108}BIRLASHTIRADI:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.14,0:00:33.58,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}VINTLAR{\c&HFFFFFF&\fscx100\fscy100} BURALADI,
+Dialogue: 0,0:00:33.58,0:00:34.12,K,,0,0,0,,VINTLAR {\c&H00D7FF&\fscx108\fscy108}BURALADI,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.12,0:00:34.46,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}YELIM{\c&HFFFFFF&\fscx100\fscy100} QOTADI.
+Dialogue: 0,0:00:34.46,0:00:34.90,K,,0,0,0,,YELIM {\c&H00D7FF&\fscx108\fscy108}QOTADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.09,0:00:35.52,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}TAYYOR{\c&HFFFFFF&\fscx100\fscy100} TELEFON
+Dialogue: 0,0:00:35.52,0:00:36.00,K,,0,0,0,,TAYYOR {\c&H00D7FF&\fscx108\fscy108}TELEFON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.00,0:00:36.53,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SINOVDAN{\c&HFFFFFF&\fscx100\fscy100} O'TADI: SUV,
+Dialogue: 0,0:00:36.53,0:00:37.01,K,,0,0,0,,SINOVDAN {\c&H00D7FF&\fscx108\fscy108}O'TADI:{\c&HFFFFFF&\fscx100\fscy100} SUV,
+Dialogue: 0,0:00:37.01,0:00:37.33,K,,0,0,0,,SINOVDAN O'TADI: {\c&H00D7FF&\fscx108\fscy108}SUV,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.33,0:00:37.70,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ALOQA{\c&HFFFFFF&\fscx100\fscy100} VA KAMERA
+Dialogue: 0,0:00:37.70,0:00:37.91,K,,0,0,0,,ALOQA {\c&H00D7FF&\fscx108\fscy108}VA{\c&HFFFFFF&\fscx100\fscy100} KAMERA
+Dialogue: 0,0:00:37.91,0:00:38.34,K,,0,0,0,,ALOQA VA {\c&H00D7FF&\fscx108\fscy108}KAMERA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.34,0:00:39.14,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}TEKSHIRILADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.44,0:00:39.75,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ENG{\c&HFFFFFF&\fscx100\fscy100} QIZG'IN PAYTDA
+Dialogue: 0,0:00:39.75,0:00:40.30,K,,0,0,0,,ENG {\c&H00D7FF&\fscx108\fscy108}QIZG'IN{\c&HFFFFFF&\fscx100\fscy100} PAYTDA
+Dialogue: 0,0:00:40.30,0:00:40.80,K,,0,0,0,,ENG QIZG'IN {\c&H00D7FF&\fscx108\fscy108}PAYTDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:40.80,0:00:41.05,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}BU{\c&HFFFFFF&\fscx100\fscy100} ZAVOD HAR
+Dialogue: 0,0:00:41.05,0:00:41.48,K,,0,0,0,,BU {\c&H00D7FF&\fscx108\fscy108}ZAVOD{\c&HFFFFFF&\fscx100\fscy100} HAR
+Dialogue: 0,0:00:41.48,0:00:41.79,K,,0,0,0,,BU ZAVOD {\c&H00D7FF&\fscx108\fscy108}HAR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:41.79,0:00:42.40,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}DAQIQADA{\c&HFFFFFF&\fscx100\fscy100} 350 TA
+Dialogue: 0,0:00:42.40,0:00:42.71,K,,0,0,0,,DAQIQADA {\c&H00D7FF&\fscx108\fscy108}350{\c&HFFFFFF&\fscx100\fscy100} TA
+Dialogue: 0,0:00:42.71,0:00:42.96,K,,0,0,0,,DAQIQADA 350 {\c&H00D7FF&\fscx108\fscy108}TA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:42.96,0:00:43.39,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}AYFON{\c&HFFFFFF&\fscx100\fscy100} YIG'ADI!
+Dialogue: 0,0:00:43.39,0:00:44.01,K,,0,0,0,,AYFON {\c&H00D7FF&\fscx108\fscy108}YIG'ADI!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:44.75,0:00:45.12,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}JAVOB{\c&HFFFFFF&\fscx100\fscy100} ESA: XITOYNING
+Dialogue: 0,0:00:45.12,0:00:45.44,K,,0,0,0,,JAVOB {\c&H00D7FF&\fscx108\fscy108}ESA:{\c&HFFFFFF&\fscx100\fscy100} XITOYNING
+Dialogue: 0,0:00:45.44,0:00:46.02,K,,0,0,0,,JAVOB ESA: {\c&H00D7FF&\fscx108\fscy108}XITOYNING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:46.02,0:00:46.66,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}CHJENCHJOU{\c&HFFFFFF&\fscx100\fscy100} SHAHRI!
+Dialogue: 0,0:00:46.66,0:00:47.14,K,,0,0,0,,CHJENCHJOU {\c&H00D7FF&\fscx108\fscy108}SHAHRI!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:47.37,0:00:47.60,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}UNI{\c&HFFFFFF&\fscx100\fscy100} HATTO AYFON
+Dialogue: 0,0:00:47.60,0:00:47.93,K,,0,0,0,,UNI {\c&H00D7FF&\fscx108\fscy108}HATTO{\c&HFFFFFF&\fscx100\fscy100} AYFON
+Dialogue: 0,0:00:47.93,0:00:48.25,K,,0,0,0,,UNI HATTO {\c&H00D7FF&\fscx108\fscy108}AYFON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:48.25,0:00:48.62,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SHAHRI{\c&HFFFFFF&\fscx100\fscy100} DEB ATASHADI.
+Dialogue: 0,0:00:48.62,0:00:48.85,K,,0,0,0,,SHAHRI {\c&H00D7FF&\fscx108\fscy108}DEB{\c&HFFFFFF&\fscx100\fscy100} ATASHADI.
+Dialogue: 0,0:00:48.85,0:00:49.36,K,,0,0,0,,SHAHRI DEB {\c&H00D7FF&\fscx108\fscy108}ATASHADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:49.71,0:00:50.50,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}2025-YILDA{\c&HFFFFFF&\fscx100\fscy100} U YERDA
+Dialogue: 0,0:00:50.50,0:00:50.70,K,,0,0,0,,2025-YILDA {\c&H00D7FF&\fscx108\fscy108}U{\c&HFFFFFF&\fscx100\fscy100} YERDA
+Dialogue: 0,0:00:50.70,0:00:51.16,K,,0,0,0,,2025-YILDA U {\c&H00D7FF&\fscx108\fscy108}YERDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:51.16,0:00:51.42,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}88{\c&HFFFFFF&\fscx100\fscy100} MILLIONDAN ORTIQ
+Dialogue: 0,0:00:51.42,0:00:52.21,K,,0,0,0,,88 {\c&H00D7FF&\fscx108\fscy108}MILLIONDAN{\c&HFFFFFF&\fscx100\fscy100} ORTIQ
+Dialogue: 0,0:00:52.21,0:00:52.67,K,,0,0,0,,88 MILLIONDAN {\c&H00D7FF&\fscx108\fscy108}ORTIQ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:52.67,0:00:53.14,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}AYFON{\c&HFFFFFF&\fscx100\fscy100} YASALGAN.
+Dialogue: 0,0:00:53.14,0:00:53.86,K,,0,0,0,,AYFON {\c&H00D7FF&\fscx108\fscy108}YASALGAN.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:54.52,0:00:54.86,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KEYINGI{\c&HFFFFFF&\fscx100\fscy100} QAYSI NARSA
+Dialogue: 0,0:00:54.86,0:00:55.13,K,,0,0,0,,KEYINGI {\c&H00D7FF&\fscx108\fscy108}QAYSI{\c&HFFFFFF&\fscx100\fscy100} NARSA
+Dialogue: 0,0:00:55.13,0:00:55.39,K,,0,0,0,,KEYINGI QAYSI {\c&H00D7FF&\fscx108\fscy108}NARSA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:55.39,0:00:55.70,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QANDAY{\c&HFFFFFF&\fscx100\fscy100} YASALISHINI
+Dialogue: 0,0:00:55.70,0:00:56.19,K,,0,0,0,,QANDAY {\c&H00D7FF&\fscx108\fscy108}YASALISHINI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:56.19,0:00:56.80,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KO'RMOQCHISIZ?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:57.28,0:00:57.55,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}IZOHDA{\c&HFFFFFF&\fscx100\fscy100} YOZING!
+Dialogue: 0,0:00:57.55,0:00:57.85,K,,0,0,0,,IZOHDA {\c&H00D7FF&\fscx108\fscy108}YOZING!{\c&HFFFFFF&\fscx100\fscy100}
