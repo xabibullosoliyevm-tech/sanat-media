@@ -3,11 +3,11 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-D = '/home/claude/work/bugu/'
+D = '/home/claude/work/ayiq/'
 FONT = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 TEXT = open(D + 'script.txt', encoding='utf-8').read().strip()
-DUR_VOICE = 51.14
-TOTAL = 52.6
+DUR_VOICE = 49.36
+TOTAL = 50.8
 
 # ---------- word timings ----------
 sil = []
@@ -49,10 +49,10 @@ ws = [weight(w)[0] for w in words]
 # anchors: sentence-end word -> long silence
 long_sil = [(a, b) for a, b in sil if b - a >= 0.25]
 ends_idx = [i for i, w in enumerate(words) if re.search(r'[.!?]$', w)]
-ANCH = {"yashaydi?": 0, "asraydi?": 1, "tug'adi.": 2, "yotadi.": 3, "o'sadi.": 4, "oziqlanadi.": 5, "ketadi.": 6, "qo'riqlanadi.": 7}
+ANCH = {"tug'adi?": (3.916, 4.237), "ayig'i!": (6.469, 7.184), "qiladi?": (9.216, 9.802), "uxlaydi.": (14.725, 15.319), "yumuq!": (22.016, 22.639), "o'sadi.": (25.840, 26.511), "ko'radi.": (30.626, 31.329), "oziqlanadi.": (35.701, 36.268), "yuradi.": (39.349, 39.993), "qo'riqlanadi.": (45.305, 45.985), "bo'lsin?": (48.392, 48.695)}
 anchors = [(-1, 0.0, speech[0][0])]
 for i in ends_idx:
-    if words[i] in ANCH: anchors.append((i, long_sil[ANCH[words[i]]][0], long_sil[ANCH[words[i]]][1]))
+    if words[i] in ANCH: anchors.append((i, ANCH[words[i]][0], ANCH[words[i]][1]))
 anchors.append((len(words) - 1, DUR_VOICE - 0.05, DUR_VOICE))
 def sp_range(t0, t1):
     return [(max(s, t0), min(e, t1)) for s, e in speech if min(e, t1) > max(s, t0)]
@@ -77,7 +77,7 @@ for i, (w, s, e) in enumerate(timed[:-1]):
     if re.search(r'[.!?]$', w):
         sent_starts.append(timed[i + 1][1])
 # sentence index (0-based) where each scene starts
-scene_sent = [0, 3, 5, 7, 9, 11, 13]
+scene_sent = [0, 3, 4, 6, 7, 8, 10]
 scene_t = [0.0] + [sent_starts[i] - 0.15 for i in scene_sent[1:]] + [TOTAL]
 print('scenes', [round(x, 2) for x in scene_t])
 
@@ -112,13 +112,13 @@ open(D + 'subs.ass', 'w', encoding='utf-8').write('\n'.join(ass) + '\n')
 # ---------- overlay (title, badge, watermark) ----------
 ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 dr = ImageDraw.Draw(ov)
-badge = "O'ZBEKISTON HAYVONLARI · 3-QISM"
+badge = "O'ZBEKISTON HAYVONLARI · 4-QISM"
 bf = ImageFont.truetype(FONT, 34)
 bw = dr.textlength(badge, font=bf)
 bx0 = (W - bw) / 2 - 30; by0 = 70
 dr.rounded_rectangle([bx0, by0, bx0 + bw + 60, by0 + 62], radius=31, fill=(30, 120, 230, 235))
 dr.text((W / 2, by0 + 31), badge, font=bf, fill='white', anchor='mm')
-title = "ONA BUXORO BUG'USI"
+title = "ONA QO'NG'IR AYIQ"
 size = 104
 while True:
     tf = ImageFont.truetype(FONT, size)
@@ -173,12 +173,12 @@ for f in range(nfr):
         fr = prev * (1 - a) + fr * a
     # particles (warm floating pollen/sparkles)
     lay = np.zeros((H, W), np.float32)
-    yy = (py - pv * t) % H
+    yy = (py + pv * 1.6 * t) % H
     xx = (px + 20 * np.sin(t * 0.8 + ph)) % W
     for i in range(NP):
         cv2.circle(lay, (int(xx[i]), int(yy[i])), int(pr[i]), 0.55 + 0.45 * math.sin(t * 2 + ph[i]), -1, cv2.LINE_AA)
     lay = cv2.GaussianBlur(lay, (0, 0), 2.2)[:, :, None]
-    fr = fr + lay * np.array([170, 235, 255], np.float32)
+    fr = fr + lay * np.array([255, 250, 245], np.float32)
     # fade in/out
     g = min(1, t / 0.4, (TOTAL - t) / 0.6)
     fr = fr * g
