@@ -30,3 +30,23 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 - Karaoke vaqtlari: AI Studio sahifasida RMS (-38 dB, 0.22 s pauza) bilan segmentlar JSON qilib olinadi.
 - Blob'ni boshqa saytga o'tkazish: tugma bosib window.open('https://publish.buffer.com/') → yangi tabda message listener → postMessage(blob). Buffer'da Idea oynasidagi input[type=file] ga DataTransfer bilan qo'yiladi → list_ideas dan asset id → create_post.
 - uploads.buffer.com PUT brauzerdan CORS sabab ishlamaydi; sandbox Buffer/HF ga chiqa olmaydi.
+
+
+## YANGI FORMULA (31-dek 2026 dan) — tonyshev.motion top roliklari tahlili
+- Top: kofe kapsulasi 2 mln, uzatmalar qutisi 1,5 mln, samolyot qo'ndirish 1,4 mln, rentgen 1 mln; oddiy tushuntirish (samolyot navbati) 10 ming.
+- 1-gap AFSONA-BUZAR: "X aslida Y emas!" / "Siz ham noto'g'ri qilasiz". "Qaysi shahar?" formati YO'Q.
+- Ekranda 2–3 so'z, kalit so'z sariq (masalan: "BU NUQSON / EMAS!").
+- Vizual: Google AI Studio (Nano Banana 2 Lite, bepul) da 4 ta HAQIQIYGA O'XSHASH rasm (makro, kesim/exploded view, qo'l bilan harakat, umumiy plan) + cairo zoom/pan, halqa, strelkalar. Birinchi 1 s da tez zoom. Gemini belgisi kesilsin (zoom >= 1.15). Namuna: 05-samolyot-deraza/scenes.py
+- 30–35 s, 3–5 qadam, oxiri: "Siz buni bilarmidingiz? Izohda yozing!"
+- Rasm limiti: AI Studio kuniga ~5–8 rasm (SANAT bilan bo'lishiladi). Limit tugasa — cairo grafika bilan.
+
+## MAVZULAR NAVBATI (tartib bilan, topics.md dagilarni o'tkazib yubor)
+1. (o'tkazildi) Lift
+2. ✅ Samolyot derazasidagi teshik
+3. Mikroto'lqinli pech ovqatni ichidan isitmaydi!
+4. Muzlatkich sovuq ishlab chiqarmaydi — issiqni olib chiqib ketadi!
+5. Mashina kaliti eshikni qanday "taniydi"?
+6. Telefon 80% dan keyin nega sekin zaryadlanadi?
+7. Choynak qaynashidan OLDIN shovqin qiladi, qaynaganda tinchiydi — nega?
+8. Svetofor sizni "ko'radi": chorrahadagi yashirin datchik
+Navbat tugasa — xuddi shu formula bo'yicha yangi afsona-buzar mavzular top (kundalik narsalar, mashina, samolyot, telefon, uy jihozlari).
