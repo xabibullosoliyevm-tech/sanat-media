@@ -2,7 +2,9 @@ import numpy as np, wave, sys
 SR=44100; DUR=float(sys.argv[1]); n=int(SR*DUR); out=np.zeros(n+SR)
 bpm=112; b=60/bpm
 def add(sig,t0,v):
-    i=int(t0*SR); out[i:i+len(sig)]+=v*sig[:len(out)-i]
+    i=int(t0*SR)
+    if i>=len(out): return
+    m=min(len(sig),len(out)-i); out[i:i+m]+=v*sig[:m]
 t=np.arange(int(SR*0.4))/SR
 kick=np.sin(2*np.pi*(55+90*np.exp(-t*30))*t)*np.exp(-t*9)
 hat=np.random.uniform(-1,1,int(SR*0.05))*np.exp(-np.arange(int(SR*0.05))/SR*80); hat=np.diff(np.r_[0,hat])*4

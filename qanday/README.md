@@ -24,3 +24,9 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 
 ## Statistika saboqlari
 - 01-futbol (54 s): 1 soatda 1324 ko'rish, 940 odam, 22 layk, lekin o'rtacha ko'rish 0:08 → keyingilari 35–40 s, birinchi 2 s da kuchli harakat, kadr har 2–3 s.
+
+## Ovozni olish (connected folder yo'q bo'lsa) — 30-dek kechqurun saboqi
+- Downloads papkasi sessiyaga ulanmagan bo'lsa, .tmp faylni olib bo'lmaydi. Ishlagan yo'l: ovozsiz videoni (musiqa+karaoke) GitHub'ga push → AI Studio sahifasida JS: raw.githubusercontent'dan videoni fetch, ovoz data:audio/wav dan, AudioContext (MediaElementSource + ovoz*1.4 → DynamicsCompressor) + video.captureStream → MediaRecorder 'video/mp4;codecs=avc1.640028,mp4a.40.2' (real vaqt, ~45 s). AudioContext uchun sahifaga tugma qo'shib computer click bilan bosish kerak.
+- Karaoke vaqtlari: AI Studio sahifasida RMS (-38 dB, 0.22 s pauza) bilan segmentlar JSON qilib olinadi.
+- Blob'ni boshqa saytga o'tkazish: tugma bosib window.open('https://publish.buffer.com/') → yangi tabda message listener → postMessage(blob). Buffer'da Idea oynasidagi input[type=file] ga DataTransfer bilan qo'yiladi → list_ideas dan asset id → create_post.
+- uploads.buffer.com PUT brauzerdan CORS sabab ishlamaydi; sandbox Buffer/HF ga chiqa olmaydi.
