@@ -32,6 +32,14 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 - uploads.buffer.com PUT brauzerdan CORS sabab ishlamaydi; sandbox Buffer/HF ga chiqa olmaydi.
 
 
+## Brauzerda yig'ish (Downloads ulanmagan bo'lsa) — 1-yanvar saboqi (06-mikroto-lqinli-pech)
+- Ovoz: AI Studio TTS tugagach `document.querySelector('audio').src` = to'liq data:audio/wav (download tugmasi .tmp ni Downloads'ga tashlaydi — kerak emas). RMS segmentlar JS bilan.
+- Rasmlar: AI Studio image chat, img data URL ni IndexedDB 'qy' (aistudio origin) ga saqla — hamma aistudio tablari o'qiy oladi.
+- Sandbox: overlay.py → overlay.webm (VP9 ALFA: matn, halqa, karaoke, "AI yordamida", musiqa) → GitHub push. Brauzerda compose (canvas: rasm zoom + overlay.webm, WebAudio ovoz*1.4 + musiqa*0.18 + kompressor, MediaRecorder mp4). rec.start() ni play() DAN KEYIN chaqir (aks holda 0,5 s bo'sh bosh).
+- eval fetch qilingan matnga Trusted Types sabab ishlamaydi — kodni to'g'ridan javascript_tool ga ber.
+- Buffer: aistudio tabida tugma → window.open(publish.buffer.com) → postMessage(blob) → Idea oynasidagi input[type=file] ga DataTransfer → list_ideas dan asset id. Blobni Buffer IndexedDB ('qy','vid') ga ham saqla.
+- YouTube Studio COOP sabab aistudio'dan opener yo'q: YouTube tabida tugma → window.open(publish.buffer.com) → o'sha Buffer popup IndexedDB'dan 'vid' ni o'qib window.opener.postMessage(blob) qiladi → YouTube input[type=file] ga DataTransfer. To'liq 24 MB nusxa ham yuklanadi.
+
 ## YANGI FORMULA (31-dek 2026 dan) — tonyshev.motion top roliklari tahlili
 - Top: kofe kapsulasi 2 mln, uzatmalar qutisi 1,5 mln, samolyot qo'ndirish 1,4 mln, rentgen 1 mln; oddiy tushuntirish (samolyot navbati) 10 ming.
 - 1-gap AFSONA-BUZAR: "X aslida Y emas!" / "Siz ham noto'g'ri qilasiz". "Qaysi shahar?" formati YO'Q.
@@ -43,7 +51,7 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 ## MAVZULAR NAVBATI (tartib bilan, topics.md dagilarni o'tkazib yubor)
 1. (o'tkazildi) Lift
 2. ✅ Samolyot derazasidagi teshik
-3. Mikroto'lqinli pech ovqatni ichidan isitmaydi!
+3. ✅ Mikroto'lqinli pech ovqatni ichidan isitmaydi!
 4. Muzlatkich sovuq ishlab chiqarmaydi — issiqni olib chiqib ketadi!
 5. Mashina kaliti eshikni qanday "taniydi"?
 6. Telefon 80% dan keyin nega sekin zaryadlanadi?
