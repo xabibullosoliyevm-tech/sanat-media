@@ -52,7 +52,7 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 1. (o'tkazildi) Lift
 2. ✅ Samolyot derazasidagi teshik
 3. ✅ Mikroto'lqinli pech ovqatni ichidan isitmaydi!
-4. Muzlatkich sovuq ishlab chiqarmaydi — issiqni olib chiqib ketadi!
+4. ✅ Muzlatkich sovuq ishlab chiqarmaydi — issiqni olib chiqib ketadi!
 5. Mashina kaliti eshikni qanday "taniydi"?
 6. Telefon 80% dan keyin nega sekin zaryadlanadi?
 7. Choynak qaynashidan OLDIN shovqin qiladi, qaynaganda tinchiydi — nega?
