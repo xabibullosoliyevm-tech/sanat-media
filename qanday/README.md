@@ -57,6 +57,18 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 6. Telefon 80% dan keyin nega sekin zaryadlanadi?
 7. Choynak qaynashidan OLDIN shovqin qiladi, qaynaganda tinchiydi — nega?
 8. Svetofor sizni "ko'radi": chorrahadagi yashirin datchik
+### YANGI NAVBAT (1-yan 2027, Tony Shev usuli: "odamni qiynaydigan muammo → o'tkir savol", foydalanuvchi tasdiqladi) — 5–8 dan OLDIN shulardan ol:
+A. ✅ Gaz bosimi: qishda qo'shnida yonadi, sizda zo'rg'a (08-gaz-bosimi)
+B. E'londa 500 km, yo'lda 350 — elektromobil aldaydimi? (ayonvizual 5K layk — sinalgan)
+C. Nega chiroq aynan kechqurun o'chadi? (cho'qqi yuklama)
+D. Telefonni 100% gacha zaryadlash batareyani buzadimi?
+E. 92 o'rniga 80 benzin quysangiz motorda nima bo'ladi? (detonatsiya)
+F. Nega bahorda krandagi suv loyqa bo'ladi?
+G. Issiq ovqatni muzlatkichga qo'ysa, u buziladimi?
+H. Nega kechqurun internet sekinlashadi?
+Har bir mavzu oldidan: shu mavzuda boshqa mualliflarda ko'rish yig'ilganini #bilasizmi / bila.sizmi1 da tekshir (bila.sizmi1: "X qanday qilib Y ga aylanadi?" formati 1–1,7 mln). Faktlarni o'zbek rasmiy manbalari bilan tekshir.
+Qo'shimcha format (har 3-roliк): "X qanday qilib Y ga aylanadi?" — qum→telefon ekrani, paxta→futbolka, bug'doy→tandir noni, neft→benzin.
+
 Navbat tugasa — xuddi shu formula bo'yicha yangi afsona-buzar mavzular top (kundalik narsalar, mashina, samolyot, telefon, uy jihozlari).
 
 ## O'SISH QOIDALARI (1-yanvar 2027, foydalanuvchi tasdiqlagan) — HAR ROLIKDA MAJBURIY
