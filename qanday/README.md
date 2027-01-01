@@ -58,3 +58,11 @@ Hook savol (0-3s) -> 5-7 bosqich koddan chizilgan 3D/infografika -> javob oxirid
 7. Choynak qaynashidan OLDIN shovqin qiladi, qaynaganda tinchiydi — nega?
 8. Svetofor sizni "ko'radi": chorrahadagi yashirin datchik
 Navbat tugasa — xuddi shu formula bo'yicha yangi afsona-buzar mavzular top (kundalik narsalar, mashina, samolyot, telefon, uy jihozlari).
+
+## O'SISH QOIDALARI (1-yanvar 2027, foydalanuvchi tasdiqlagan) — HAR ROLIKDA MAJBURIY
+Statistika (29-dek – 1-yan): futbol 1448 ko'rish / 10 ulashish (yagona "hit"); qolganlari 58–191 ko'rish, saqlash ≈ 0, ulashish ≈ 1. O'rtacha ko'rish: qanday 10–19 s (33 s roliklarda), hayvonlar (ai.paints) 11–13 s (50 s roliklarda) — rolik uzun.
+1. Instagram reel'da hamkorlik: qandayyasaladi.uz postlarida create_post metadata.instagram.collaborators = ["ai.paints.ancestors"]; ai.paints.ancestors reel'larida = ["qandayyasaladi.uz"]. Rolik ikkala profil lentasida chiqadi (birinchi marta taklifni foydalanuvchi telefonda qabul qiladi).
+2. Post matnida savoldan keyin doim: "📌 Saqlab qo'ying va do'stingizga yuboring — u ham bilmasa kerak 😉" (hayvonlar uchun: "📌 Saqlab qo'ying va farzandingizga ko'rsating 😉"). Saqlash/ulashish — algoritm uchun eng kuchli signal.
+3. Birinchi 1 soniya: eng kuchli kadr + ekranda katta 2–3 so'zli yozuv 0.3 s ichida chiqsin; ovozli ilmoq 2 s dan oshmasin.
+4. Trend musiqa: search_instagram_audio (query bo'sh) → metadata.instagram.audio, audioVolume 12, videoVolume 100. HOZIR ISHLAMAYDI ("Connect this Instagram channel through Facebook Login") — xato bersa musiqasiz joyla, to'xtama.
+5. Rasm limiti: AI Studio kunlik limiti tugasa gemini.google.com/app (yangi chat, '.ql-editor' ga insertText, button[aria-label="Отправить сообщение"]); yuklangan fayl Downloads'ga UUID.tmp nomi bilan tushadi — hajmi bo'yicha aniqla.
