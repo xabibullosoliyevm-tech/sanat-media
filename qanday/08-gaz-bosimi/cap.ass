@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Poppins,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,230,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:00.47,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QISHDA{\c&HFFFFFF&\fscx100\fscy100} QO'SHNINGIZDA
+Dialogue: 0,0:00:00.47,0:00:01.25,K,,0,0,0,,QISHDA {\c&H00D7FF&\fscx108\fscy108}QO'SHNINGIZDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.25,0:00:01.52,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}GAZ{\c&HFFFFFF&\fscx100\fscy100} YONADI, SIZDA
+Dialogue: 0,0:00:01.52,0:00:01.99,K,,0,0,0,,GAZ {\c&H00D7FF&\fscx108\fscy108}YONADI,{\c&HFFFFFF&\fscx100\fscy100} SIZDA
+Dialogue: 0,0:00:01.99,0:00:02.35,K,,0,0,0,,GAZ YONADI, {\c&H00D7FF&\fscx108\fscy108}SIZDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.35,0:00:02.62,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}ESA{\c&HFFFFFF&\fscx100\fscy100} ZO'RG'A.
+Dialogue: 0,0:00:02.62,0:00:03.14,K,,0,0,0,,ESA {\c&H00D7FF&\fscx108\fscy108}ZO'RG'A.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.37,0:00:03.85,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}NEGA?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.02,0:00:04.27,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}GAZ{\c&HFFFFFF&\fscx100\fscy100} QUVURDA XUDDI
+Dialogue: 0,0:00:04.27,0:00:04.72,K,,0,0,0,,GAZ {\c&H00D7FF&\fscx108\fscy108}QUVURDA{\c&HFFFFFF&\fscx100\fscy100} XUDDI
+Dialogue: 0,0:00:04.72,0:00:05.06,K,,0,0,0,,GAZ QUVURDA {\c&H00D7FF&\fscx108\fscy108}XUDDI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.06,0:00:05.46,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SUVDEK{\c&HFFFFFF&\fscx100\fscy100} OQADI: BOSIM
+Dialogue: 0,0:00:05.46,0:00:05.86,K,,0,0,0,,SUVDEK {\c&H00D7FF&\fscx108\fscy108}OQADI:{\c&HFFFFFF&\fscx100\fscy100} BOSIM
+Dialogue: 0,0:00:05.86,0:00:06.21,K,,0,0,0,,SUVDEK OQADI: {\c&H00D7FF&\fscx108\fscy108}BOSIM{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.21,0:00:06.56,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KATTA{\c&HFFFFFF&\fscx100\fscy100} JOYDAN KICHIK
+Dialogue: 0,0:00:06.56,0:00:06.95,K,,0,0,0,,KATTA {\c&H00D7FF&\fscx108\fscy108}JOYDAN{\c&HFFFFFF&\fscx100\fscy100} KICHIK
+Dialogue: 0,0:00:06.95,0:00:07.35,K,,0,0,0,,KATTA JOYDAN {\c&H00D7FF&\fscx108\fscy108}KICHIK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.35,0:00:07.75,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}JOYGA.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.90,0:00:08.25,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SOVUQ{\c&HFFFFFF&\fscx100\fscy100} TUSHSA, BUTUN
+Dialogue: 0,0:00:08.25,0:00:08.71,K,,0,0,0,,SOVUQ {\c&H00D7FF&\fscx108\fscy108}TUSHSA,{\c&HFFFFFF&\fscx100\fscy100} BUTUN
+Dialogue: 0,0:00:08.71,0:00:09.06,K,,0,0,0,,SOVUQ TUSHSA, {\c&H00D7FF&\fscx108\fscy108}BUTUN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.06,0:00:09.52,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}MAHALLA{\c&HFFFFFF&\fscx100\fscy100} BIR VAQTDA
+Dialogue: 0,0:00:09.52,0:00:09.77,K,,0,0,0,,MAHALLA {\c&H00D7FF&\fscx108\fscy108}BIR{\c&HFFFFFF&\fscx100\fscy100} VAQTDA
+Dialogue: 0,0:00:09.77,0:00:10.18,K,,0,0,0,,MAHALLA BIR {\c&H00D7FF&\fscx108\fscy108}VAQTDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.18,0:00:10.68,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}PECHKANI{\c&HFFFFFF&\fscx100\fscy100} YOQADI.
+Dialogue: 0,0:00:10.68,0:00:11.14,K,,0,0,0,,PECHKANI {\c&H00D7FF&\fscx108\fscy108}YOQADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.37,0:00:11.80,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KUNLIK{\c&HFFFFFF&\fscx100\fscy100} ISTE'MOL 46
+Dialogue: 0,0:00:11.80,0:00:12.34,K,,0,0,0,,KUNLIK {\c&H00D7FF&\fscx108\fscy108}ISTE'MOL{\c&HFFFFFF&\fscx100\fscy100} 46
+Dialogue: 0,0:00:12.34,0:00:12.55,K,,0,0,0,,KUNLIK ISTE'MOL {\c&H00D7FF&\fscx108\fscy108}46{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.55,0:00:13.20,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}MILLIONDAN{\c&HFFFFFF&\fscx100\fscy100} 72 MILLION
+Dialogue: 0,0:00:13.20,0:00:13.41,K,,0,0,0,,MILLIONDAN {\c&H00D7FF&\fscx108\fscy108}72{\c&HFFFFFF&\fscx100\fscy100} MILLION
+Dialogue: 0,0:00:13.41,0:00:13.90,K,,0,0,0,,MILLIONDAN 72 {\c&H00D7FF&\fscx108\fscy108}MILLION{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.90,0:00:14.17,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KUB{\c&HFFFFFF&\fscx100\fscy100} METRGACHA OSHIB
+Dialogue: 0,0:00:14.17,0:00:14.76,K,,0,0,0,,KUB {\c&H00D7FF&\fscx108\fscy108}METRGACHA{\c&HFFFFFF&\fscx100\fscy100} OSHIB
+Dialogue: 0,0:00:14.76,0:00:15.14,K,,0,0,0,,KUB METRGACHA {\c&H00D7FF&\fscx108\fscy108}OSHIB{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.14,0:00:15.62,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KETADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.83,0:00:16.19,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QUVUR{\c&HFFFFFF&\fscx100\fscy100} BOSHIDAGI UYLAR
+Dialogue: 0,0:00:16.19,0:00:16.75,K,,0,0,0,,QUVUR {\c&H00D7FF&\fscx108\fscy108}BOSHIDAGI{\c&HFFFFFF&\fscx100\fscy100} UYLAR
+Dialogue: 0,0:00:16.75,0:00:17.11,K,,0,0,0,,QUVUR BOSHIDAGI {\c&H00D7FF&\fscx108\fscy108}UYLAR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.11,0:00:17.46,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}GAZNI{\c&HFFFFFF&\fscx100\fscy100} BIRINCHI OLADI,
+Dialogue: 0,0:00:17.46,0:00:17.97,K,,0,0,0,,GAZNI {\c&H00D7FF&\fscx108\fscy108}BIRINCHI{\c&HFFFFFF&\fscx100\fscy100} OLADI,
+Dialogue: 0,0:00:17.97,0:00:18.38,K,,0,0,0,,GAZNI BIRINCHI {\c&H00D7FF&\fscx108\fscy108}OLADI,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.38,0:00:18.79,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}OXIRGI{\c&HFFFFFF&\fscx100\fscy100} UYLARGA ESA
+Dialogue: 0,0:00:18.79,0:00:19.25,K,,0,0,0,,OXIRGI {\c&H00D7FF&\fscx108\fscy108}UYLARGA{\c&HFFFFFF&\fscx100\fscy100} ESA
+Dialogue: 0,0:00:19.25,0:00:19.50,K,,0,0,0,,OXIRGI UYLARGA {\c&H00D7FF&\fscx108\fscy108}ESA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.50,0:00:19.86,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}BOSIM{\c&HFFFFFF&\fscx100\fscy100} KAM YETIB
+Dialogue: 0,0:00:19.86,0:00:20.11,K,,0,0,0,,BOSIM {\c&H00D7FF&\fscx108\fscy108}KAM{\c&HFFFFFF&\fscx100\fscy100} YETIB
+Dialogue: 0,0:00:20.11,0:00:20.47,K,,0,0,0,,BOSIM KAM {\c&H00D7FF&\fscx108\fscy108}YETIB{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.47,0:00:20.93,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}BORADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.17,0:00:21.46,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}YANA{\c&HFFFFFF&\fscx100\fscy100} BIR SABAB:
+Dialogue: 0,0:00:21.46,0:00:21.70,K,,0,0,0,,YANA {\c&H00D7FF&\fscx108\fscy108}BIR{\c&HFFFFFF&\fscx100\fscy100} SABAB:
+Dialogue: 0,0:00:21.70,0:00:22.08,K,,0,0,0,,YANA BIR {\c&H00D7FF&\fscx108\fscy108}SABAB:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.30,0:00:22.69,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}KIMDIR{\c&HFFFFFF&\fscx100\fscy100} NOQONUNIY NASOS
+Dialogue: 0,0:00:22.69,0:00:23.21,K,,0,0,0,,KIMDIR {\c&H00D7FF&\fscx108\fscy108}NOQONUNIY{\c&HFFFFFF&\fscx100\fscy100} NASOS
+Dialogue: 0,0:00:23.21,0:00:23.55,K,,0,0,0,,KIMDIR NOQONUNIY {\c&H00D7FF&\fscx108\fscy108}NASOS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.55,0:00:23.98,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QO'YSA,{\c&HFFFFFF&\fscx100\fscy100} U GAZNI
+Dialogue: 0,0:00:23.98,0:00:24.13,K,,0,0,0,,QO'YSA, {\c&H00D7FF&\fscx108\fscy108}U{\c&HFFFFFF&\fscx100\fscy100} GAZNI
+Dialogue: 0,0:00:24.13,0:00:24.47,K,,0,0,0,,QO'YSA, U {\c&H00D7FF&\fscx108\fscy108}GAZNI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.47,0:00:24.85,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SO'RIB{\c&HFFFFFF&\fscx100\fscy100} OLADI VA
+Dialogue: 0,0:00:24.85,0:00:25.19,K,,0,0,0,,SO'RIB {\c&H00D7FF&\fscx108\fscy108}OLADI{\c&HFFFFFF&\fscx100\fscy100} VA
+Dialogue: 0,0:00:25.19,0:00:25.38,K,,0,0,0,,SO'RIB OLADI {\c&H00D7FF&\fscx108\fscy108}VA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.38,0:00:26.05,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QO'SHNILARDA{\c&HFFFFFF&\fscx100\fscy100} BOSIM
+Dialogue: 0,0:00:26.05,0:00:26.39,K,,0,0,0,,QO'SHNILARDA {\c&H00D7FF&\fscx108\fscy108}BOSIM{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.39,0:00:26.78,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}TUSHIB{\c&HFFFFFF&\fscx100\fscy100} KETADI.
+Dialogue: 0,0:00:26.78,0:00:27.21,K,,0,0,0,,TUSHIB {\c&H00D7FF&\fscx108\fscy108}KETADI.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.49,0:00:27.92,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}SIZNING{\c&HFFFFFF&\fscx100\fscy100} UYINGIZ
+Dialogue: 0,0:00:27.92,0:00:28.35,K,,0,0,0,,SIZNING {\c&H00D7FF&\fscx108\fscy108}UYINGIZ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.35,0:00:28.87,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}QUVURNING{\c&HFFFFFF&\fscx100\fscy100} BOSHIDAMI
+Dialogue: 0,0:00:28.87,0:00:29.39,K,,0,0,0,,QUVURNING {\c&H00D7FF&\fscx108\fscy108}BOSHIDAMI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.39,0:00:29.68,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}YOKI{\c&HFFFFFF&\fscx100\fscy100} OXIRIDAMI?
+Dialogue: 0,0:00:29.68,0:00:30.25,K,,0,0,0,,YOKI {\c&H00D7FF&\fscx108\fscy108}OXIRIDAMI?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.51,0:00:30.81,K,,0,0,0,,{\c&H00D7FF&\fscx108\fscy108}IZOHDA{\c&HFFFFFF&\fscx100\fscy100} YOZING!
+Dialogue: 0,0:00:30.81,0:00:31.15,K,,0,0,0,,IZOHDA {\c&H00D7FF&\fscx108\fscy108}YOZING!{\c&HFFFFFF&\fscx100\fscy100}
