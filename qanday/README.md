@@ -78,3 +78,9 @@ Statistika (29-dek – 1-yan): futbol 1448 ko'rish / 10 ulashish (yagona "hit");
 3. Birinchi 1 soniya: eng kuchli kadr + ekranda katta 2–3 so'zli yozuv 0.3 s ichida chiqsin; ovozli ilmoq 2 s dan oshmasin.
 4. Trend musiqa: search_instagram_audio (query bo'sh) → metadata.instagram.audio, audioVolume 12, videoVolume 100. HOZIR ISHLAMAYDI ("Connect this Instagram channel through Facebook Login") — xato bersa musiqasiz joyla, to'xtama.
 5. Rasm limiti: AI Studio kunlik limiti tugasa gemini.google.com/app (yangi chat, '.ql-editor' ga insertText, button[aria-label="Отправить сообщение"]); yuklangan fayl Downloads'ga UUID.tmp nomi bilan tushadi — hajmi bo'yicha aniqla.
+
+## "AGAR ... BO'LSA NIMA BO'LARDI?" SERIYASI (2-yan 2027, foydalanuvchi tasdiqladi)
+- Qahramon: ROBOT TEMIR (Gayka rad etildi). Uslub: JIDDIY, fotoreal kino kadri (multfilm emas). Gemini prompt: "photorealistic cinematic film still ... TEMIR is a compact realistic household robot about 1 meter tall: brushed gunmetal and matte white panels with visible screws and worn edges, a dark glass visor face with two calm round cyan LED eyes (no mouth), a thin antenna with a small orange status light." Bitta Gemini chatida ketma-ket so'rab — robot bir xil chiqadi.
+- Ovoz: Mako, QUVNOQ uslub (foydalanuvchiga jiddiy ovoz emas, quvnoq ovoz yoqdi).
+- Musiqa: cmusic.py (kino uslubidagi pad + yurak urishi), diktor gapirganda sidechaincompress bilan pasayadi.
+- Namuna: 09-temir-elektrsiz/ (scenes.py, cmusic.py).
